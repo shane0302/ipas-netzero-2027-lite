@@ -178,6 +178,7 @@
   .map-dot.ng { background: rgba(251,113,133,0.22); color: var(--bad); border-color: var(--bad); }
   .map-dot.ans { background: rgba(56,215,240,0.22); color: var(--accent); border-color: var(--accent); }
   .table-wrap { overflow-x: auto; margin-top: 10px; }
+  #cheatArea { grid-template-columns: minmax(0, 1fr); }
   table { width: 100%; border-collapse: collapse; font-size: 13px; }
   th, td { border-bottom: 1px solid var(--border); padding: 10px 12px; text-align: left; vertical-align: top; }
   th { color: var(--gold); font-weight: 800; background: var(--bg2); white-space: nowrap; }
@@ -213,7 +214,7 @@
       <div class="brand-mark">NZ</div>
       <div>
         <h1>iPAS 淨零碳規劃管理師（初級）互動備考系統 <span class="badge lite">免費體驗版 16 題</span></h1>
-        <span>RIFTFRAME × HookLab ｜ 100% 原創情境題庫・離線免安裝・支援手機與電腦</span>
+        <span>RIFTFRAME × HookLab ｜ 情境練習題（AI 協助編寫）・離線免安裝・支援手機與電腦</span>
       </div>
     </div>
     <div style="display:flex;gap:8px;align-items:center;">
@@ -237,7 +238,7 @@
     <div class="hero-banner">
       <div>
         <h2>一次搞懂碳費、CBAM 與 ISO 三兄弟</h2>
-        <p>2026 年台灣碳費實質開徵、歐盟 CBAM 正式收費！本系統依經濟部 iPAS 最新官方評鑑架構打造 <strong>16 題原創情境題</strong>，即時抓出你的最弱領域與考點陷阱。全部紀錄保存在你的裝置本機，不上傳任何資料。</p>
+        <p>2026 年台灣碳費實質開徵、歐盟 CBAM 自 2026 年起計入排放，2027 年 2 月 1 日起開賣憑證。本系統依經濟部 iPAS 最新官方評鑑架構打造 <strong>16 題情境練習題</strong>，即時抓出你的最弱領域與考點陷阱。全部紀錄保存在你的裝置本機，不上傳任何資料。</p>
       </div>
       <div style="display:flex;gap:10px;flex-wrap:wrap;">
         <button class="btn primary" onclick="switchTab('practice')">開始刷題練習</button>
@@ -291,13 +292,14 @@
     
 <div class="cta-lite">
   <h3 style="font-size:17px;margin-bottom:6px;">免費體驗版已包含 16 題核心試玩與弱點診斷</h3>
-  <p class="muted" style="font-size:13.5px;margin-bottom:12px;">涵蓋 2026 台灣碳費計算、EU CBAM 50 噸豁免、ISO 14064-1 六大類別與 14067 分配階層。<strong>完整正式版（NT$549 一次買斷・無月費）</strong>一次解鎖：</p>
+  <p class="muted" style="font-size:13.5px;margin-bottom:12px;">涵蓋 2026 台灣碳費計算、EU CBAM 50 噸豁免、ISO 14064-1 六大類別與 14067 分配階層。覺得有幫助，可以看<strong>完整版（NT$549，一次買斷，沒有月費）</strong>：</p>
   <ul style="padding-left:18px;font-size:13.5px;display:grid;gap:4px;margin-bottom:14px;">
-    <li><strong>100 題完整原創情境題庫</strong>（L11 淨零基礎 50 題 ＋ L12 盤查與足跡 50 題，對應雙科完整模考題量）</li>
+    <li><strong>100 題情境練習題</strong>（L11 淨零基礎 50 題 ＋ L12 盤查與足跡 50 題，對應雙科完整模考題量）</li>
     <li><strong>8 大考前急救對照速查表</strong>（碳費、CBAM、ISO 三兄弟、類別 1–6、分配階層）</li>
     <li><strong>無限次計時雙科模擬考</strong>（自動檢核「均分 ≥ 70 且單科 ≥ 60」獲證紅線）＋ JSON 跨裝置備份</li>
   </ul>
-  <span class="pill l2">請於 RIFTFRAME / HookLab 官方蝦皮或 Portaly 賣場取得完整版</span>
+  <a class="btn primary" href="https://portaly.cc/shane168" target="_blank" rel="noopener" style="text-decoration:none;display:inline-block;">到 Portaly 看完整版</a>
+  <p class="muted" style="font-size:12.5px;margin-top:10px;">題目由 AI 工具協助編寫，供考前自我練習，非 iPAS 官方出版品。</p>
 </div>
 
   </section>
@@ -364,14 +366,14 @@
 </main>
 
 <footer>
-  <strong>誠實聲明與版權說明：</strong>本系統收錄之題目與詳解皆由 RIFTFRAME / HookLab 依據經濟部 iPAS「AI 應用規劃師（初級）」官方公開評鑑範圍 <strong>100% 原創編寫</strong>，絕不翻印或節錄任何出版社／第三方商業題庫。本工具為輔助備考練習用途，非官方機構出版，亦不承諾必然通過考試；實際考試規則與日期請一律以 iPAS 官方網站公告為準。
+  <strong>誠實聲明與版權說明：</strong>本系統收錄之題目與詳解皆由 RIFTFRAME / HookLab 依據經濟部 iPAS「淨零碳規劃管理師（初級）」官方公開評鑑範圍 <strong>由 AI 工具協助編寫</strong>，絕不翻印或節錄任何出版社／第三方商業題庫。本工具為輔助備考練習用途，非官方機構出版，亦不承諾必然通過考試；實際考試規則與日期請一律以 iPAS 官方網站公告為準。
 </footer>
 
 <script>
 const IS_LITE = true;
 const STORAGE_KEY = "ipas_netzero_studio_v1_lite";
-const QUESTIONS = [{"id": "L11-01", "subject": "L1", "domain": "氣候趨勢與專有名詞", "difficulty": "基礎", "q": "某電子企業在年度永續說明會宣稱已完成「淨零排放（Net Zero）」，但僅揭露了廠區用電（範疇二）歸零，未處理供應鏈與燃料燃燒。依據主流定義，該宣稱最明顯忽略了什麼核心概念？", "options": ["淨零通常要求涵蓋所有溫室氣體與全價值鏈實質減量，僅針對殘餘排放做碳移除平衡", "淨零僅需處理產品運輸階段，不需含電力", "淨零只計算二氧化碳，其他氣體如甲烷可忽略", "只要購買等量碳權即可直接宣稱淨零，不需實質減排"], "ans": 0, "explain": "淨零排放（Net Zero）強調涵蓋全溫室氣體（CO2、CH4、N2O 等）及價值鏈實質深度減量，最後僅對「無法消除的殘餘排放」透過碳移除（CDR）達到平衡；相較之下，傳統碳中和常聚焦特定邊界與 CO2 抵換。", "trap": "考題常把「碳中和」與「淨零排放」混寫；看到只靠買碳權、只算範疇二或只算 CO2 就稱淨零，一律有誤。", "mnemonic": "淨零＝全氣體＋全鏈深減＋殘餘移除。"}, {"id": "L11-08", "subject": "L1", "domain": "氣候趨勢與專有名詞", "difficulty": "基礎", "q": "「碳定價（Carbon Pricing）」兩大經典政策工具，分別是透過固定價格與固定總量來引導減排，下列配對何者正確？", "options": ["碳稅／碳費＝價格管制；排放交易（ETS）＝總量管制與市場定價", "碳稅／碳費＝總量管制；排放交易（ETS）＝固定單價", "兩者皆由政府直接發放現金補助高排企業", "排放交易屬於強制禁令，完全禁止買賣配額"], "ans": 0, "explain": "碳稅／碳費由政府設定「每噸價格」，最終減量視市場反應；總量管制排放交易（Cap-and-Trade / ETS）由政府設定「排放上限總量」，配額價格由市場拍賣交易決定。", "trap": "必考對應：定價不定量（稅／費）vs 定量不定價（ETS）。", "mnemonic": "稅費鎖價格，ETS 鎖總量。"}, {"id": "L11-14", "subject": "L1", "domain": "國際永續倡議與揭露", "difficulty": "進階", "q": "在 TCFD 與 IFRS S2 的氣候風險分類中，「政府開徵碳費、歐盟實施 CBAM、消費者轉向低碳品牌」分別屬於哪一類風險？", "options": ["作業資訊安全風險", "急性實體風險（Acute Physical Risk）", "慢性實體風險（Chronic Physical Risk）", "轉型風險（Transition Risk：政策法規與市場風險）"], "ans": 3, "explain": "氣候風險分為「實體風險」（急性：颱風豪雨熱浪；慢性：海平面上升、平均氣溫升高）與「轉型風險」（政策與法規、技術、市場、聲譽）。碳費與 CBAM 屬於轉型中的政策與法規風險。", "trap": "看到「法規、碳費、技術替代、品牌抵制」選轉型風險；看到「颱風、乾旱、淹水、升溫」才選實體風險。", "mnemonic": "天災算實體，法規技術市場算轉型。"}, {"id": "L11-16", "subject": "L1", "domain": "國際永續倡議與揭露", "difficulty": "進階", "q": "比較全球永續報導準則 **GRI** 與 **SASB（及 IFRS S1/S2）** 的「重大性」對象差異，下列敘述何者最精準？", "options": ["GRI 僅要求揭露溫室氣體，不包含勞工與人權議題", "兩者內容完全相同，只是發行機構國家不同", "GRI 主要聚焦投資人的財務回報；SASB 聚焦社區環保抗議", "GRI 聚焦企業對經濟、環境、社會的「外部衝擊重大性」；SASB 聚焦影響企業價值的「財務重大性」且高度分產業"], "ans": 3, "explain": "GRI 面向廣泛利害關係人（衝擊重大性：公司對世界做了什麼）；SASB 劃分 77 個細分產業，面向投資人（財務重大性：外部永續議題如何影響公司獲利與現金流）。", "trap": "雙重重大性（Double Materiality）則是歐盟 CSRD 同時要求「衝擊＋財務」兩側揭露。", "mnemonic": "GRI 看對外衝擊，SASB 看對內財報。"}, {"id": "L11-22", "subject": "L1", "domain": "歐盟 CBAM 正式期規範", "difficulty": "基礎", "q": "下列哪一組產業**全部**屬於 EU CBAM 2026 年正式實施期首批管制的 6 大產業部門？", "options": ["半導體、紡織成衣、塑橡膠、食品加工、木業、汽車", "鋼鐵、鋁、水泥、肥料、電力、氫", "鋁、銅、鋰、黃金、原油、天然氣", "鋼鐵、玻璃、造紙、航空、海運、電池"], "ans": 1, "explain": "EU CBAM 第一階段涵蓋 6 大部門（以歐盟海關 CN Code 界定）：鋼鐵、鋁、水泥、肥料、電力、氫。台灣扣件業（螺絲螺栓）即因屬鋼鐵下游稅則而被納入。", "trap": "台灣出口主力「螺絲、螺栓」常是考題例子，它屬於「鋼鐵」部門下游；半導體與紡織目前不在首批 6 類。", "mnemonic": "鋼鋁水泥肥電氫，六大先鋒進歐盟。"}, {"id": "L11-24", "subject": "L1", "domain": "歐盟 CBAM 正式期規範", "difficulty": "進階", "q": "依 EU CBAM 2026 正式期簡化與修正規定，對於單一歐盟進口商全年進口鋼鐵、鋁、水泥或肥料的「微量豁免門檻」為何？", "options": ["只要來自台灣且無工廠煙囪即一律豁免", "單一貨櫃低於 100 公噸即可永久免查驗", "全年累計貨值不超過 150 歐元即豁免", "全年累計淨重不超過 50 公噸可享豁免（電力與氫氣不適用此門檻）"], "ans": 3, "explain": "歐盟實施 50 公噸年度累計質量豁免門檻，降低少量進口中小企業的申報負擔；但電力與氫氣不適用該 50 公噸豁免規定。", "trap": "舊題庫常寫「每批貨值 150 歐元」（那是早期過渡期門檻）；2026 正式期要留意已調整為「全年 50 公噸」且排除電與氫。", "mnemonic": "正式期 50 噸豁免，電和氫不給過。"}, {"id": "L11-33", "subject": "L1", "domain": "台灣碳費與淨零法規", "difficulty": "進階", "q": "某台灣一般製造廠（非高碳洩漏風險行業，調整係數為 1）年度合計溫室氣體排放量為 40,000 公噸 CO2e，未申請自主減量計畫（適用一般費率每公噸 300 元）。請問該廠扣除起徵免徵額 K=25,000 後，年度應繳碳費為多少？", "options": ["新台幣 1,200 萬元", "新台幣 150 萬元", "新台幣 750 萬元", "新台幣 450 萬元"], "ans": 3, "explain": "一般事業計算公式：收費排放量 = (40,000 - 25,000) × 1 = 15,000 公噸；應繳碳費 = 15,000 × 300 元 = 新台幣 4,500,000 元（450 萬元）。", "trap": "最經典計算陷阱：忘記減掉免徵額 25,000 公噸就直接拿 40,000 × 300 = 1,200 萬。", "mnemonic": "先扣 K 值 2.5 萬，再乘費率算鈔票。"}, {"id": "L11-44", "subject": "L1", "domain": "ISO 14068-1 碳中和與碳資產", "difficulty": "進階", "q": "依據 **ISO 14068-1** 的「碳中和實施階層（Carbon Neutrality Hierarchy）」，企業實現碳中和的**正確優先順序**為何？", "options": ["先買便宜碳權抵換 → 有餘力再考慮減排 → 最後增加碳移除", "① 優先實質減少溫室氣體排放 → ② 增加標的內碳移除（Removals）→ ③ 最後才以合格碳信用額（Carbon Credits）抵換殘餘排放", "三種方法權重完全相同，可隨意互換順序", "先增加廣告預算 → 購買外國憑證 → 取消盤查"], "ans": 1, "explain": "ISO 14068-1 嚴格訂立「階層原則」：必須優先採取實質減量措施，其次才是標的內部之碳移除增強，最後對仍無法消除的「未減量殘餘排放」才准許以合格碳信用額抵換。", "trap": "考題最愛考「先買碳權就能宣稱達標嗎？」答案一律不行，必須證明減量優先且具碳中和管理計畫。", "mnemonic": "先減排 → 再移除 → 最後才抵換。"}, {"id": "L12-02", "subject": "L2", "domain": "ISO 14064-1 邊界與範疇分類", "difficulty": "進階", "q": "甲公司持有乙工廠 40% 股權，但甲公司擁有乙工廠完整日常營運政策制定與指揮權。若甲公司採「**營運控制權法**」，應計入乙工廠多少比例的排放量？若改採「**股權比例法**」呢？", "options": ["營運控制權法計 40%；股權比例法計 100%", "兩者皆計 40%", "營運控制權法計 100%；股權比例法計 40%", "兩者皆計 0%，由乙工廠自行申報即可"], "ans": 2, "explain": "採營運控制權法時，只要對營運政策有完全執行權，即須計入 100% 排放（無控制權計 0%）；採股權比例法時，則嚴格依持股比例（40%）計算。", "trap": "最經典情境計算題：營運控制看「有沒有權（0% 或 100%）」，股權法才按比例切。", "mnemonic": "營運控制全有或全無（100%/0%），股權按趴數。"}, {"id": "L12-06", "subject": "L2", "domain": "ISO 14064-1 邊界與範疇分類", "difficulty": "進階", "q": "某企業清查「員工每日通勤交通」、「員工出差搭高鐵與飛機」、「委外貨運業者運送成品給客戶」。在 ISO 14064-1:2018 中屬於哪一類別？", "options": ["類別 2（輸入能源）", "類別 3（運輸產生之間接溫室氣體排放）", "類別 5（相關產品使用）", "類別 1（移動燃燒源）"], "ans": 1, "explain": "凡「非組織擁有或控制之交通工具」產生的上下游貨運、商務旅行、員工通勤與客戶訪客交通，均歸類於類別 3（運輸間接排放）。", "trap": "判斷關鍵在於「車子是誰的？」：自有公務車＝類別 1；委外貨運與員工自駕通勤＝類別 3。", "mnemonic": "自己的車放 1，別人的車與出差通勤放 3。"}, {"id": "L12-10", "subject": "L2", "domain": "ISO 14064-1 邊界與範疇分類", "difficulty": "進階", "q": "某企業在年度清冊中計算範疇二（類別 2）外購電力時，同時列出了「依台電公布全國平均電力排碳係數計算」及「依特定綠電 PPA 合約係數計算」。這兩者分別稱為何種方法？", "options": ["截斷準則與敏感度分析", "地點基礎法（Location-based）與市場基礎法（Market-based）", "股權比例法與營運控制權法", "搖籃到大門與搖籃到墳墓"], "ans": 1, "explain": "地點基礎法採用電網區域平均排放係數（如台灣能源署每年公告之電力排碳係數）；市場基礎法反映企業實際契約採購工具（如 PPA、綠電憑證 T-REC），且未覆蓋用電部分應採用「殘餘電力組合係數」。", "trap": "國際倡議與 IFRS S2 普遍要求「雙軌並列揭露（Dual Reporting）」：地點法與市場法同時報。", "mnemonic": "看電網平均＝地點法；看購電合約憑證＝市場法。"}, {"id": "L12-16", "subject": "L2", "domain": "ISO 14064-1 量化計算與係數", "difficulty": "進階", "q": "某辦公室年度總用電量為 **200,000 度（kWh）**，假設該年度台灣公告之電力排碳係數為 **0.495 kg CO2e / 度**。請問該年度範疇二電力排放量為多少**公噸** CO2e？", "options": ["404 公噸 CO2e", "99,000 公噸 CO2e", "99 公噸 CO2e", "9.9 公噸 CO2e"], "ans": 2, "explain": "200,000 度 × 0.495 kg CO2e/度 ＝ 99,000 kg CO2e；除以 1,000 換算為公噸 ＝ **99 公噸 CO2e**。", "trap": "小數點與單位陷阱：題目問「公噸」而非「公斤」，沒除以 1,000 就直接掉進第一個選項。", "mnemonic": "算完公斤記得 ÷1000 才變公噸！"}, {"id": "L12-26", "subject": "L2", "domain": "清冊管理、顯著性與查證", "difficulty": "基礎", "q": "溫室氣體盤查的「**基準年（Base Year）**」在下列哪種情況下通常**需要**重新計算（Recalculation）？", "options": ["企業發生重大併購／剝離業務、盤查邊界異動、計算方法變更或發現重大錯誤", "執行了節能換燈專案導致排放下降 10%", "今年氣候變熱所以辦公室多開冷氣", "公司因接到大訂單，今年自然擴產導致用電增加 20%"], "ans": 0, "explain": "有機成長（擴產、增班、氣候變化、節能措施）反映真實績效，**不重算**基準年；只有「結構性變化（併購/分割/外包）、量化方法變更或發現顯著錯誤」超過自訂門檻（如 5%）時才須重算基準年。", "trap": "超高頻考題：買新廠擴產≠併購？對，自己蓋新廠增加產能屬於「有機成長」，不重算基準年！併購既有他廠才要重算！", "mnemonic": "併購錯誤換方法＝重算；擴產節能天氣熱＝不重算。"}, {"id": "L12-28", "subject": "L2", "domain": "清冊管理、顯著性與查證", "difficulty": "進階", "q": "外部第三方查驗機構對企業溫室氣體清冊執行查證（依 ISO 14064-3）時，「**合理保證（Reasonable Assurance）**」與「**有限保證（Limited Assurance）**」有何差異？", "options": ["合理保證查核深度與證據要求較高，結論採正面肯定表述（如「無重大誤述且符合準則」）；有限保證查核範圍較淺，結論採負面消極表述（如「未發現重大錯誤」）", "只有中小企業需要合理保證", "兩者法規效力與收費完全一樣", "合理保證的抽樣較少、結論採否定表述；有限保證較嚴謹"], "ans": 0, "explain": "合理保證（高信賴度、多抽樣查驗原始單據）給出「正面表述」；有限保證（中信賴度、分析性覆核為主）給出「負面表述（沒有發現任何事項顯示不實）」。環境部法定納管大戶多要求較高強度之合理保證。", "trap": "正負表述對照必考：合理＝肯定句；有限＝「未發現...」否定句。", "mnemonic": "合理查得深說「對」，有限查得淺說「沒看到錯」。"}, {"id": "L12-42", "subject": "L2", "domain": "ISO 14067 產品碳足跡與 LCA", "difficulty": "進階", "q": "計算一款木製家具的產品碳足跡時，ISO 14067 規定對「**碳抵換（Carbon Offsetting）**」應採取什麼立場？", "options": ["**不得**將購買的外部碳權抵換從產品碳足跡（CFP）計算結果中扣除；CFP 必須呈現產品真實產生的排放量", "可直接從產品 CFP 數值中扣除已購碳權，把原本 50 kg 寫成 0 kg", "只要多付 10% 稅金就可以歸零", "僅限出口歐洲時可以扣除"], "ans": 0, "explain": "ISO 14067 明訂：**CFP 量化結果禁止納入碳抵換扣除**。企業若另行購買碳權宣稱碳中和，須於報告之外獨立呈現，不可直接把產品本身碳排寫小或寫零。", "trap": "超高頻觀念陷阱：「買碳權可以降低產品碳足跡數字嗎？」絕對不行！", "mnemonic": "產品碳足跡不能扣碳權，要就另案講碳中和。"}, {"id": "L12-45", "subject": "L2", "domain": "PCR、分配原則與計算實務", "difficulty": "進階", "q": "某食品廠在一個月內共用一條烘烤產線生產兩款餅乾：甲款 **3,000 kg**、乙款 **1,000 kg**。該產線當月總碳排為 **2,000 kg CO2e**。若依「**重量物理分配**」，每公斤甲款餅乾應分攤多少碳排？", "options": ["2.0 kg CO2e / kg", "0.5 kg CO2e / kg", "1.0 kg CO2e / kg", "1.5 kg CO2e / kg"], "ans": 1, "explain": "總產量 = 3,000 + 1,000 = 4,000 kg；甲款分配比例 = 3,000 / 4,000 = 75% → 分攤 1,500 kg CO2e；除以甲款產量 3,000 kg ＝ **0.5 kg CO2e / kg**。", "trap": "看清楚題目最後問的是「甲款**總**分攤（1,500 kg）」還是「**每公斤**甲款分攤（0.5 kg）」！", "mnemonic": "先切總額比例，再除以該品數量得單件碳足跡。"}];
-const CHEAT_SHEETS = [{"subject": "L1", "title": "台灣碳費制度核心公式與費率表（2026 實質課徵）", "headers": ["對象 / 方案", "門檻或條件", "費率 / 係數", "高頻計算陷阱"], "rows": [["起徵門檻（K 值）", "範疇一＋二年排 ≧ 2.5 萬噸", "一般事業先扣 25,000 噸", "不是只算煙囪；要加用電"], ["一般費率", "未提自主減量計畫", "NT$300 / 公噸 CO2e", "2030 規劃調升至 1,200–1,800"], ["優惠費率 A", "自主減量達行業別指定削減率", "NT$50 / 公噸 CO2e", "A 比 B 嚴格也更便宜"], ["優惠費率 B", "自主減量達技術標竿指定削減率", "NT$100 / 公噸 CO2e", "每年 4/30 前交進度報告"], ["高碳洩漏風險（核定）", "鋼鐵/水泥等提計畫經核定", "排放調整係數第一期 0.2", "不與 K 值重複扣；沒達標補 300"]]}, {"subject": "L2", "title": "ISO 14064-1:2018 六大排放類別分類卡", "headers": ["類別", "對應 GHG Protocol", "典型排放源", "常見漏抓陷阱"], "rows": [["類別 1 直接", "Scope 1", "鍋爐、自有車隊、製程、冷媒", "化糞池甲烷、CO2 滅火器"], ["類別 2 輸入能源", "Scope 2", "外購電力、蒸氣、熱、冷", "外購蒸氣屬類別 2 非 1"], ["類別 3 運輸", "Scope 3", "委外貨運、出差、員工通勤", "別人的車放 3，自有放 1"], ["類別 4 組織使用", "Scope 3", "買原料/服務、自來水、廢棄物", "水費單「度」是 m³ 非 kWh"], ["類別 5 產品使用", "Scope 3", "賣出產品使用耗電、報廢、投資", "4 進 5 出（買用 4 賣用 5）"], ["類別 6 其他", "Scope 3", "無法歸入 1–5 之其他來源", "3–6 皆須做顯著性鑑別"]]}];
+const QUESTIONS = [{"id": "L11-01", "subject": "L1", "domain": "氣候趨勢與專有名詞", "difficulty": "基礎", "q": "某電子企業在年度永續說明會宣稱已完成「淨零排放（Net Zero）」，但僅揭露了廠區用電（範疇二）歸零，未處理供應鏈與燃料燃燒。依據主流定義，該宣稱最明顯忽略了什麼核心概念？", "options": ["全價值鏈各種溫室氣體須先深度減排，再以碳移除平衡殘餘排放", "以綠電覆蓋全年外購電力，再以相同度數抵銷鍋爐與供應商的排放", "只須盤點整條供應鏈的二氧化碳，甲烷與其他氣體列為自願揭露", "以基準年排放量購足避免排放型額度，即可取代價值鏈減量"], "ans": 0, "explain": "淨零排放（Net Zero）強調涵蓋全溫室氣體（CO2、CH4、N2O 等）及價值鏈實質深度減量，最後僅對「無法消除的殘餘排放」透過碳移除（CDR）達到平衡；相較之下，傳統碳中和常聚焦特定邊界與 CO2 抵換。", "trap": "考題常把「碳中和」與「淨零排放」混寫；看到只靠買碳權、只算範疇二或只算 CO2 就稱淨零，一律有誤。", "mnemonic": "淨零＝全氣體＋全鏈深減＋殘餘移除。"}, {"id": "L11-08", "subject": "L1", "domain": "氣候趨勢與專有名詞", "difficulty": "基礎", "q": "「碳定價（Carbon Pricing）」兩大經典政策工具，分別是透過固定價格與固定總量來引導減排，下列配對何者正確？", "options": ["碳稅／碳費設定單價，排放交易設定總量並由市場定價", "碳稅／碳費設定排放總量，排放交易由政府固定每噸成交價格", "兩者都設定每噸排放價格，再由企業自行決定配額發行總量", "兩者都先設定全國排放上限，再由拍賣結果決定每噸應繳費用"], "ans": 0, "explain": "碳稅／碳費由政府設定「每噸價格」，最終減量視市場反應；總量管制排放交易（Cap-and-Trade / ETS）由政府設定「排放上限總量」，配額價格由市場拍賣交易決定。", "trap": "必考對應：定價不定量（稅／費）vs 定量不定價（ETS）。", "mnemonic": "稅費鎖價格，ETS 鎖總量。"}, {"id": "L11-14", "subject": "L1", "domain": "國際永續倡議與揭露", "difficulty": "進階", "q": "在 TCFD 與 IFRS S2 的氣候風險分類中，「政府開徵碳費、歐盟實施 CBAM、消費者轉向低碳品牌」分別屬於哪一類風險？", "options": ["信用風險，因三者均屬客戶未能按期履約的情形", "急性實體風險，因三者都可能在短期內使企業中斷營運", "慢性實體風險，因消費偏好及碳成本會逐年累積影響", "轉型風險，分別涉及政策法規與市場需求的變化"], "ans": 3, "explain": "氣候風險分為「實體風險」（急性：颱風豪雨熱浪；慢性：海平面上升、平均氣溫升高）與「轉型風險」（政策與法規、技術、市場、聲譽）。碳費與 CBAM 屬於轉型中的政策與法規風險。", "trap": "看到「法規、碳費、技術替代、品牌抵制」選轉型風險；看到「颱風、乾旱、淹水、升溫」才選實體風險。", "mnemonic": "天災算實體，法規技術市場算轉型。"}, {"id": "L11-16", "subject": "L1", "domain": "國際永續倡議與揭露", "difficulty": "進階", "q": "比較全球永續報導準則 GRI 與 SASB（及 IFRS S1/S2） 的「重大性」對象差異，下列敘述何者最精準？", "options": ["兩者均只考慮可能影響投資決策的議題，GRI 另外要求按所在地區分產業", "兩者均以企業對環境的外部衝擊為唯一判準，只在指標採用的計量單位上有所差異", "GRI 依產業評估外部議題對企業現金流的影響，SASB 評估企業對社會及環境的衝擊", "GRI 關注企業對經濟、環境及社會的衝擊，SASB 按產業關注影響企業價值的財務重大議題"], "ans": 3, "explain": "GRI 面向廣泛利害關係人（衝擊重大性：公司對世界做了什麼）；SASB 劃分 77 個細分產業，面向投資人（財務重大性：外部永續議題如何影響公司獲利與現金流）。", "trap": "雙重重大性（Double Materiality）則是歐盟 CSRD 同時要求「衝擊＋財務」兩側揭露。", "mnemonic": "GRI 看對外衝擊，SASB 看對內財報。"}, {"id": "L11-22", "subject": "L1", "domain": "歐盟 CBAM 正式期規範", "difficulty": "基礎", "q": "下列哪一組產業全部屬於 EU CBAM 2026 年正式實施期首批管制的 6 大產業部門？", "options": ["半導體、紡織成衣、塑橡膠、食品加工、木業、汽車", "鋼鐵、鋁、水泥、肥料、電力、氫", "鋁、銅、鋰、黃金、原油、天然氣", "鋼鐵、玻璃、造紙、航空、海運、電池"], "ans": 1, "explain": "EU CBAM 第一階段涵蓋 6 大部門（以歐盟海關 CN Code 界定）：鋼鐵、鋁、水泥、肥料、電力、氫。台灣扣件業（螺絲螺栓）即因屬鋼鐵下游稅則而被納入。", "trap": "台灣出口主力「螺絲、螺栓」常是考題例子，它屬於「鋼鐵」部門下游；半導體與紡織目前不在首批 6 類。", "mnemonic": "鋼鋁水泥肥電氫，六大先鋒進歐盟。"}, {"id": "L11-24", "subject": "L1", "domain": "歐盟 CBAM 正式期規範", "difficulty": "進階", "q": "依 EU CBAM 2026 正式期簡化與修正規定，對於單一歐盟進口商全年進口鋼鐵、鋁、水泥或肥料的「微量豁免門檻」為何？", "options": ["按出口製造商分別累計重量，各供應商未達門檻的貨物均可豁免", "按單批進口淨重判斷，每批未達 50 公噸即可免計全年累積量", "以單一進口商的年度貨值為準，累計不超過 150 歐元即可適用質量豁免", "全年累計淨重不超過 50 公噸可豁免，電力與氫氣不適用"], "ans": 3, "explain": "單一進口商全年合計四類貨品淨重未超過 50 公噸，可在報關時申明豁免；超過後，當年度全部進口量均納管。", "trap": "恰好 50 公噸可申明豁免，電力與氫不適用此門檻。", "mnemonic": "四類合計看全年，超過五十全數計。"}, {"id": "L11-33", "subject": "L1", "domain": "台灣碳費與淨零法規", "difficulty": "進階", "q": "某台灣一般製造廠（非高碳洩漏風險行業，調整係數為 1）年度合計溫室氣體排放量為 40,000 公噸 CO2e，未申請自主減量計畫（適用一般費率每公噸 300 元）。請問該廠扣除起徵免徵額 K=25,000 後，年度應繳碳費為多少？", "options": ["新台幣 1,200 萬元", "新台幣 150 萬元", "新台幣 750 萬元", "新台幣 450 萬元"], "ans": 3, "explain": "一般事業計算公式：收費排放量 = (40,000 - 25,000) × 1 = 15,000 公噸；應繳碳費 = 15,000 × 300 元 = 新台幣 4,500,000 元（450 萬元）。", "trap": "最經典計算陷阱：忘記減掉免徵額 25,000 公噸就直接拿 40,000 × 300 = 1,200 萬。", "mnemonic": "先扣 K 值 2.5 萬，再乘費率算鈔票。"}, {"id": "L11-44", "subject": "L1", "domain": "ISO 14068-1 碳中和與碳資產", "difficulty": "進階", "q": "依據 ISO 14068-1 的「碳中和實施階層（Carbon Neutrality Hierarchy）」，企業實現碳中和的正確優先順序為何？", "options": ["先抵換已量化的總排放，再減少標的內排放，最後以移除補足碳信用不足的部分", "先實質減排，再增加標的內移除，最後以合格碳信用抵換殘餘排放", "先實質減排，再以碳信用抵換，最後才評估標的內增加移除的機會", "先增加標的內移除，再抵換剩餘排放，把源頭減排留作下一期改善"], "ans": 1, "explain": "ISO 14068-1 嚴格訂立「階層原則」：必須優先採取實質減量措施，其次才是標的內部之碳移除增強，最後對仍無法消除的「未減量殘餘排放」才准許以合格碳信用額抵換。", "trap": "考題最愛考「先買碳權就能宣稱達標嗎？」答案一律不行，必須證明減量優先且具碳中和管理計畫。", "mnemonic": "先減排 → 再移除 → 最後才抵換。"}, {"id": "L12-02", "subject": "L2", "domain": "ISO 14064-1 邊界與範疇分類", "difficulty": "進階", "q": "甲公司持有乙工廠 40% 股權，但甲公司擁有乙工廠完整日常營運政策制定與指揮權。若甲公司採「營運控制權法」，應計入乙工廠多少比例的排放量？若改採「股權比例法」呢？", "options": ["營運控制權法計 40%；股權比例法計 100%", "兩者皆計 40%", "營運控制權法計 100%；股權比例法計 40%", "兩者皆計 0%，由乙工廠自行申報即可"], "ans": 2, "explain": "採營運控制權法時，只要對營運政策有完全執行權，即須計入 100% 排放（無控制權計 0%）；採股權比例法時，則嚴格依持股比例（40%）計算。", "trap": "最經典情境計算題：營運控制看「有沒有權（0% 或 100%）」，股權法才按比例切。", "mnemonic": "營運控制全有或全無（100%/0%），股權按趴數。"}, {"id": "L12-06", "subject": "L2", "domain": "ISO 14064-1 邊界與範疇分類", "difficulty": "進階", "q": "某企業清查「員工每日通勤交通」、「員工出差搭高鐵與飛機」、「委外貨運業者運送成品給客戶」。在 ISO 14064-1:2018 中屬於哪一類別？", "options": ["類別 2，按高鐵與其他運具使用的能源列為輸入能源", "類別 3，列為運輸產生的間接溫室氣體排放", "類別 5，按成品交貨後的交通活動列為產品使用排放", "類別 1，按出差與貨運行程所耗燃料列為移動燃燒"], "ans": 1, "explain": "凡「非組織擁有或控制之交通工具」產生的上下游貨運、商務旅行、員工通勤與客戶訪客交通，均歸類於類別 3（運輸間接排放）。", "trap": "判斷關鍵在於「車子是誰的？」：自有公務車＝類別 1；委外貨運與員工自駕通勤＝類別 3。", "mnemonic": "自己的車放 1，別人的車與出差通勤放 3。"}, {"id": "L12-10", "subject": "L2", "domain": "ISO 14064-1 邊界與範疇分類", "difficulty": "進階", "q": "某企業在年度清冊中計算範疇二（類別 2）外購電力時，同時列出了「依該年度公告的全國平均電力排碳係數計算」及「依特定綠電 PPA 合約係數計算」。這兩者分別稱為何種方法？", "options": ["質量平衡法（Mass Balance）與直接監測法（Direct Measurement）", "地點基礎法（Location-based）與市場基礎法（Market-based）", "控制權法（Control Approach）與股權比例法（Equity Share Approach）", "市場基礎法（Market-based）與地點基礎法（Location-based）"], "ans": 1, "explain": "地點基礎法採用電網區域平均排放係數（如台灣能源署每年公告之電力排碳係數）；市場基礎法反映企業實際契約採購工具（如 PPA、綠電憑證 T-REC），；未覆蓋的用電須依適用規則選用係數，例如可取得且適用的殘餘電力組合係數。", "trap": "合約係數反映購電安排；地點法使用電網平均係數。應依適用的揭露準則區分兩種數字。", "mnemonic": "看電網平均＝地點法；看購電合約憑證＝市場法。"}, {"id": "L12-16", "subject": "L2", "domain": "ISO 14064-1 量化計算與係數", "difficulty": "進階", "q": "某辦公室年度總用電量為 200,000 度（kWh），假設該年度台灣公告之電力排碳係數為 0.495 kg CO2e / 度。請問該年度範疇二電力排放量為多少公噸 CO2e？", "options": ["404 公噸 CO2e", "99,000 公噸 CO2e", "99 公噸 CO2e", "9.9 公噸 CO2e"], "ans": 2, "explain": "200,000 度 × 0.495 kg CO2e/度 ＝ 99,000 kg CO2e；除以 1,000 換算為公噸 ＝ 99 公噸 CO2e。", "trap": "小數點與單位陷阱：題目問「公噸」而非「公斤」，沒除以 1,000 就會把 99,000 公斤誤報為 99,000 公噸。", "mnemonic": "算完公斤記得 ÷1000 才變公噸！"}, {"id": "L12-26", "subject": "L2", "domain": "清冊管理、顯著性與查證", "difficulty": "基礎", "q": "溫室氣體盤查的「基準年（Base Year）」在下列哪種情況下通常需要重新計算（Recalculation）？", "options": ["因重大併購或剝離而改變邊界、量化方法重大變更，或發現重大錯誤", "因夏季高溫延長冷氣開機時間，使當年外購電力排放超過原預估值", "在既有廠房增設節能設備，使每單位產品的年度天然氣用量持續下降", "在邊界與量化方法相同下，因客戶訂單增加而擴班生產，使本年度用電量大幅成長"], "ans": 0, "explain": "有機成長（擴產、增班、氣候變化、節能措施）反映真實績效，不重算基準年；只有「結構性變化（併購/分割/外包）、量化方法變更或發現顯著錯誤」超過自訂門檻（如 5%）時才須重算基準年。", "trap": "自建新廠擴產屬有機成長；併購既有工廠則屬結構性改變，應按重算政策評估影響。", "mnemonic": "併購錯誤換方法＝重算；擴產節能天氣熱＝不重算。"}, {"id": "L12-28", "subject": "L2", "domain": "清冊管理、顯著性與查證", "difficulty": "進階", "q": "外部第三方查驗機構對企業溫室氣體清冊執行查證（依 ISO 14064-3）時，「合理保證（Reasonable Assurance）」與「有限保證（Limited Assurance）」有何差異？", "options": ["合理保證要求較深入的查核與證據，採正面結論；有限保證的程序較少，採「未發現」式結論", "合理保證與有限保證均採正面結論，依企業排放量大小決定是否增列改善建議", "兩者要求的證據與查核深度相同，差異僅在合理保證須公開報告而有限保證採內部留存", "合理保證所需證據較少，以未發現重大誤述作結；有限保證所需證據較多，採正面結論"], "ans": 0, "explain": "合理保證要求較深入的查核，結論採正面表述；有限保證以「未發現重大誤述」表述。台灣公告應盤查登錄及查驗的事業，查驗結果依法須達合理保證。", "trap": "2025 年 3 月 4 日公告新增的擴大盤查對象僅須盤查登錄，免查驗。", "mnemonic": "合理查得深說「對」，有限查得淺說「沒看到錯」。"}, {"id": "L12-42", "subject": "L2", "domain": "ISO 14067 產品碳足跡與 LCA", "difficulty": "進階", "q": "計算一款木製家具的產品碳足跡時，ISO 14067 規定對「碳抵換（Carbon Offsetting）」應採取什麼立場？", "options": ["產品碳足跡須呈現產品本身的排放，不得扣除外購碳權的抵換量", "若碳權已註銷且數量等於產品的生命週期排放，即可把抵換後的淨值標示為產品碳足跡", "僅能自產品使用階段扣除外部碳權，其他生命週期階段均照實列報", "先按產品銷量分攤已購碳權，再以各產品分攤額調減製造階段排放"], "ans": 0, "explain": "ISO 14067 明訂：CFP 量化結果禁止納入碳抵換扣除。企業若另行購買碳權宣稱碳中和，須於報告之外獨立呈現，不可直接把產品本身碳排寫小或寫零。", "trap": "超高頻觀念陷阱：「買碳權可以降低產品碳足跡數字嗎？」絕對不行！", "mnemonic": "產品碳足跡不能扣碳權，要就另案講碳中和。"}, {"id": "L12-45", "subject": "L2", "domain": "PCR、分配原則與計算實務", "difficulty": "進階", "q": "某食品廠在一個月內共用一條烘烤產線生產兩款餅乾：甲款 3,000 kg、乙款 1,000 kg。該產線當月總碳排為 2,000 kg CO2e。若依「重量物理分配」，每公斤甲款餅乾應分攤多少碳排？", "options": ["2.0 kg CO2e / kg", "0.5 kg CO2e / kg", "1.0 kg CO2e / kg", "1.5 kg CO2e / kg"], "ans": 1, "explain": "總產量 = 3,000 + 1,000 = 4,000 kg；甲款分配比例 = 3,000 / 4,000 = 75% → 分攤 1,500 kg CO2e；除以甲款產量 3,000 kg ＝ 0.5 kg CO2e / kg。", "trap": "看清楚題目最後問的是「甲款總分攤（1,500 kg）」還是「每公斤甲款分攤（0.5 kg）」！", "mnemonic": "先切總額比例，再除以該品數量得單件碳足跡。"}];
+const CHEAT_SHEETS = [{"subject": "L1", "title": "台灣碳費制度核心公式與費率表（2026 實質課徵）", "headers": ["對象 / 方案", "門檻或條件", "費率 / 係數", "高頻計算陷阱"], "rows": [["納管門檻與扣除額", "公告應盤查登錄及查驗的電力、燃氣供應業與製造業", "直接排放＋用電間接排放達 2.5 萬噸", "計費時非高碳洩漏事業另扣 K 值 2.5 萬噸"], ["一般費率", "未提自主減量計畫", "NT$300 / 公噸 CO2e", "未達指定目標，該年回到一般費率"], ["優惠費率 A", "自主減量達行業別指定削減率", "NT$50 / 公噸 CO2e", "A 比 B 嚴格也更便宜"], ["優惠費率 B", "自主減量達技術標竿指定削減率", "NT$100 / 公噸 CO2e", "每年 4/30 前交進度報告"], ["高碳洩漏風險（核定）", "計畫核定，繳費當年 1/31 前申請並經認定", "排放調整係數第一期 0.2", "高碳洩漏事業不扣 2.5 萬噸"]]}, {"subject": "L2", "title": "ISO 14064-1:2018 六大排放類別分類卡", "headers": ["類別", "對應 GHG Protocol", "典型排放源", "常見漏抓陷阱"], "rows": [["類別 1 直接", "Scope 1", "鍋爐、自有車隊、製程、冷媒", "化糞池甲烷、CO2 滅火器"], ["類別 2 輸入能源", "Scope 2", "外購電力、蒸氣、熱、冷", "外購蒸氣屬類別 2 非 1"], ["類別 3 運輸", "Scope 3", "委外貨運、出差、員工通勤", "別人的車放 3，自有放 1"], ["類別 4 組織使用", "Scope 3", "買原料/服務、自來水、廢棄物", "水費單「度」是 m³ 非 kWh"], ["類別 5 產品使用", "Scope 3", "賣出產品使用耗電、報廢、投資", "4 進 5 出（買用 4 賣用 5）"], ["類別 6 其他", "Scope 3", "無法歸入 1–5 之其他來源", "3–6 皆須做顯著性鑑別"]]}];
 const OPT_LETTERS = ["A", "B", "C", "D"];
 
 let state = loadState();
@@ -384,12 +386,30 @@ let wbMode = "wrong";
 function defaultState() {
   return { theme: "dark", stats: {}, bookmarks: {}, notes: {} };
 }
+function normalizeState(parsed) {
+  const clean = defaultState();
+  clean.theme = parsed?.theme === "light" ? "light" : "dark";
+  for (const { id } of QUESTIONS) {
+    const stats = parsed?.stats?.[id];
+    if (stats && [stats.right, stats.wrong, stats.streak].every(n => Number.isSafeInteger(n) && n >= 0)) {
+      const pick = stats.lastPick;
+      clean.stats[id] = {
+        right: stats.right, wrong: stats.wrong, streak: stats.streak,
+        lastPick: Number.isInteger(pick) && pick >= 0 && pick < 4 ? pick : null,
+        lastCorrect: stats.lastCorrect === true
+      };
+    }
+    if (parsed?.bookmarks?.[id] === true) clean.bookmarks[id] = true;
+    if (typeof parsed?.notes?.[id] === "string") clean.notes[id] = parsed.notes[id];
+  }
+  return clean;
+}
 function loadState() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) return defaultState();
     const parsed = JSON.parse(raw);
-    return { ...defaultState(), ...parsed };
+    return normalizeState(parsed);
   } catch { return defaultState(); }
 }
 function saveState() {
@@ -454,22 +474,41 @@ function renderDashboard() {
       else { l2Ans++; if (s.lastCorrect) l2Ok++; }
     }
   });
-  document.getElementById("stAnswered").textContent = `${answered} / ${total}`;
-  document.getElementById("stPct").textContent = `完成度 ${Math.round(answered / total * 100)}%`;
+  document.getElementById("stAnswered").textContent = ("" +
+        (answered) +
+        " / " +
+        (total));
+  document.getElementById("stPct").textContent = ("完成度 " +
+        (Math.round(answered / total * 100)) +
+        "%");
   const acc = attemptsTotal ? Math.round(correctTotal / attemptsTotal * 100) : null;
-  document.getElementById("stAcc").textContent = acc === null ? "—" : `${acc}%`;
+  document.getElementById("stAcc").textContent = acc === null ? "—" : ("" +
+        (acc) +
+        "%");
   const l1Max = QUESTIONS.filter(q => q.subject === "L1").length;
   const l2Max = QUESTIONS.filter(q => q.subject === "L2").length;
   const l1Score = l1Ans ? Math.round(l1Ok / l1Ans * 100) : null;
   const l2Score = l2Ans ? Math.round(l2Ok / l2Ans * 100) : null;
   const el1 = document.getElementById("stL1");
-  el1.textContent = l1Score === null ? "—" : `${l1Score}%`;
+  el1.textContent = l1Score === null ? "—" : ("" +
+        (l1Score) +
+        "%");
   el1.className = "stat-val " + (l1Score === null ? "" : l1Score >= 60 ? "good" : "bad");
-  document.getElementById("stL1Sub").textContent = `已練 ${l1Ans}/${l1Max} 題（低標安全線 60%）`;
+  document.getElementById("stL1Sub").textContent = ("已練 " +
+        (l1Ans) +
+        "/" +
+        (l1Max) +
+        " 題（低標安全線 60%）");
   const el2 = document.getElementById("stL2");
-  el2.textContent = l2Score === null ? "—" : `${l2Score}%`;
+  el2.textContent = l2Score === null ? "—" : ("" +
+        (l2Score) +
+        "%");
   el2.className = "stat-val " + (l2Score === null ? "" : l2Score >= 70 ? "good" : "gold-t");
-  document.getElementById("stL2Sub").textContent = `已練 ${l2Ans}/${l2Max} 題（均分目標 70%）`;
+  document.getElementById("stL2Sub").textContent = ("已練 " +
+        (l2Ans) +
+        "/" +
+        (l2Max) +
+        " 題（均分目標 70%）");
 
   const bars = Object.entries(domMap).sort((a, b) => {
     const pa = a[1].att ? a[1].ok / a[1].att : 1.1;
@@ -479,11 +518,30 @@ function renderDashboard() {
   document.getElementById("domainBars").innerHTML = bars.map(([name, d]) => {
     const pct = d.att ? Math.round(d.ok / d.att * 100) : 0;
     const color = !d.att ? "var(--muted)" : pct >= 80 ? "var(--good)" : pct >= 60 ? "var(--gold)" : "var(--bad)";
-    const label = d.att ? `${pct}% (${d.ok}/${d.att})` : `未作答 (${d.total} 題)`;
-    return `<div class="bar-row">
-      <div class="bar-head"><span><span class="pill ${d.sub === 'L1' ? 'l1' : 'l2'}" style="margin-right:6px;">${d.sub === 'L1' ? 'L11' : 'L12'}</span>${escapeHtml(name)}</span><strong style="color:${color}">${label}</strong></div>
-      <div class="bar-track"><div class="bar-fill" style="width:${d.att ? pct : 0}%;background:${color};"></div></div>
-    </div>`;
+    const label = d.att ? ("" +
+        (pct) +
+        "% (" +
+        (d.ok) +
+        "/" +
+        (d.att) +
+        ")") : ("未作答 (" +
+        (d.total) +
+        " 題)");
+    return ("<div class=\"bar-row\">\n      <div class=\"bar-head\"><span><span class=\"pill " +
+        (d.sub === 'L1' ? 'l1' : 'l2') +
+        "\" style=\"margin-right:6px;\">" +
+        (d.sub === 'L1' ? 'L11' : 'L12') +
+        "</span>" +
+        (escapeHtml(name)) +
+        "</span><strong style=\"color:" +
+        (color) +
+        "\">" +
+        (label) +
+        "</strong></div>\n      <div class=\"bar-track\"><div class=\"bar-fill\" style=\"width:" +
+        (d.att ? pct : 0) +
+        "%;background:" +
+        (color) +
+        ";\"></div></div>\n    </div>");
   }).join("");
 }
 
@@ -521,7 +579,9 @@ function applyPracFilters() {
     return true;
   });
   if (pracIdx >= pracList.length) pracIdx = 0;
-  document.getElementById("pracCount").textContent = `${pracList.length} 題`;
+  document.getElementById("pracCount").textContent = ("" +
+        (pracList.length) +
+        " 題");
   renderPracCard();
 }
 
@@ -539,64 +599,98 @@ function recordAnswer(q, chosen) {
 function renderPracCard() {
   const area = document.getElementById("pracArea");
   if (!pracList.length) {
-    area.innerHTML = `<div class="card empty">目前篩選條件下沒有題目，請切換條件再試。</div>`;
+    area.innerHTML = "<div class=\"card empty\">目前篩選條件下沒有題目，請切換條件再試。</div>";
     return;
   }
   const q = pracList[pracIdx];
   const s = state.stats[q.id];
-  const answered = s && s.lastPick !== null && s.lastPick !== undefined;
+  const answered = s && s.lastPick != null;
   const isBm = !!state.bookmarks[q.id];
   const noteVal = state.notes[q.id] || "";
-  area.innerHTML = `
-    <div class="q-card">
-      <div class="q-meta">
-        <span class="pill ${q.subject === 'L1' ? 'l1' : 'l2'}">${q.subject === 'L1' ? 'L11｜淨零基礎概論' : 'L12｜碳盤查與足跡'}</span>
-        <span class="pill">${escapeHtml(q.domain)}</span>
-        <span class="pill ${q.difficulty === '魔王情境題' ? 'hard' : ''}">${escapeHtml(q.difficulty)}</span>
-        <span class="pill">${q.id}（第 ${pracIdx + 1} / ${pracList.length} 題）</span>
-        <button class="btn sm ${isBm ? 'gold' : ''}" style="margin-left:auto;" onclick="toggleBookmark('${q.id}')">${isBm ? '已收藏 ★' : '收藏 ☆'}</button>
-      </div>
-      <div class="q-text">${escapeHtml(q.q)}</div>
-      <div class="opt-list">
-        ${q.options.map((opt, idx) => {
+  area.innerHTML = ("\n    <div class=\"q-card\">\n      <div class=\"q-meta\">\n        <span class=\"pill " +
+        (q.subject === 'L1' ? 'l1' : 'l2') +
+        "\">" +
+        (q.subject === 'L1' ? 'L11｜淨零基礎概論' : 'L12｜碳盤查與足跡') +
+        "</span>\n        <span class=\"pill\">" +
+        (escapeHtml(q.domain)) +
+        "</span>\n        <span class=\"pill " +
+        (q.difficulty === '魔王情境題' ? 'hard' : '') +
+        "\">" +
+        (escapeHtml(q.difficulty)) +
+        "</span>\n        <span class=\"pill\">" +
+        (q.id) +
+        "（第 " +
+        (pracIdx + 1) +
+        " / " +
+        (pracList.length) +
+        " 題）</span>\n        <button class=\"btn sm " +
+        (isBm ? 'gold' : '') +
+        "\" style=\"margin-left:auto;\" onclick=\"toggleBookmark('" +
+        (q.id) +
+        "')\">" +
+        (isBm ? '已收藏 ★' : '收藏 ☆') +
+        "</button>\n      </div>\n      <div class=\"q-text\">" +
+        (escapeHtml(q.q)) +
+        "</div>\n      <div class=\"opt-list\">\n        " +
+        (q.options.map((opt, idx) => {
           let cls = "opt";
           if (answered) {
             if (idx === q.ans) cls += " correct";
             else if (idx === s.lastPick && s.lastPick !== q.ans) cls += " wrong";
           }
-          return `<button class="${cls}" onclick="pickPrac(${idx})">
-            <span class="opt-key">${OPT_LETTERS[idx]}</span>
-            <span>${escapeHtml(opt)}</span>
-          </button>`;
-        }).join("")}
-      </div>
-      ${answered ? `
-        <div class="explain-box">
-          <h4>${s.lastCorrect ? '<span class="good">答對了！</span>' : '<span class="bad">答錯了 — 正確答案：' + OPT_LETTERS[q.ans] + '</span>'} <span class="muted" style="font-size:12px;font-weight:500;">（累計對 ${s.right}／錯 ${s.wrong}｜連對 ${s.streak}/2 移出錯題本）</span></h4>
-          <div>${escapeHtml(q.exp)}</div>
-          <div class="trap-line">考點陷阱：${escapeHtml(q.trap)}</div>
-          <div class="memo-line">速記口訣：${escapeHtml(q.memo)}</div>
-        </div>
-        <textarea class="note-area" placeholder="寫下你的個人複習筆記（自動存於本機）..." oninput="saveNote('${q.id}', this.value)">${escapeHtml(noteVal)}</textarea>
-      ` : ""}
-      <div class="q-footer">
-        <button class="btn" ${pracIdx === 0 ? "disabled" : ""} onclick="pracIdx--;renderPracCard();">← 上一題</button>
-        <div style="display:flex;gap:8px;">
-          ${answered ? `<button class="btn sm" onclick="resetOne('${q.id}')">重做此題</button>` : ""}
-          <button class="btn primary" ${pracIdx >= pracList.length - 1 ? "disabled" : ""} onclick="pracIdx++;renderPracCard();">下一題 →</button>
-        </div>
-      </div>
-      <div class="q-map">
-        ${pracList.map((mq, i) => {
+          return ("<button class=\"" +
+        (cls) +
+        "\" onclick=\"pickPrac(" +
+        (idx) +
+        ")\">\n            <span class=\"opt-key\">" +
+        (OPT_LETTERS[idx]) +
+        "</span>\n            <span>" +
+        (escapeHtml(opt)) +
+        "</span>\n          </button>");
+        }).join("")) +
+        "\n      </div>\n      " +
+        (answered ? ("\n        <div class=\"explain-box\">\n          <h4>" +
+        (s.lastCorrect ? '<span class="good">答對了！</span>' : '<span class="bad">答錯了 — 正確答案：' + OPT_LETTERS[q.ans] + '</span>') +
+        " <span class=\"muted\" style=\"font-size:12px;font-weight:500;\">（累計對 " +
+        (s.right) +
+        "／錯 " +
+        (s.wrong) +
+        "｜連對 " +
+        (s.streak) +
+        "/2 移出錯題本）</span></h4>\n          <div>" +
+        (escapeHtml(q.explain)) +
+        "</div>\n          <div class=\"trap-line\">考點陷阱：" +
+        (escapeHtml(q.trap)) +
+        "</div>\n          <div class=\"memo-line\">速記口訣：" +
+        (escapeHtml(q.mnemonic)) +
+        "</div>\n        </div>\n        <textarea class=\"note-area\" placeholder=\"寫下你的個人複習筆記（自動存於本機）...\" oninput=\"saveNote('" +
+        (q.id) +
+        "', this.value)\">" +
+        (escapeHtml(noteVal)) +
+        "</textarea>\n      ") : "") +
+        "\n      <div class=\"q-footer\">\n        <button class=\"btn\" " +
+        (pracIdx === 0 ? "disabled" : "") +
+        " onclick=\"pracIdx--;renderPracCard();\">← 上一題</button>\n        <div style=\"display:flex;gap:8px;\">\n          " +
+        (answered ? ("<button class=\"btn sm\" onclick=\"resetOne('" +
+        (q.id) +
+        "')\">重做此題</button>") : "") +
+        "\n          <button class=\"btn primary\" " +
+        (pracIdx >= pracList.length - 1 ? "disabled" : "") +
+        " onclick=\"pracIdx++;renderPracCard();\">下一題 →</button>\n        </div>\n      </div>\n      <div class=\"q-map\">\n        " +
+        (pracList.map((mq, i) => {
           const ms = state.stats[mq.id];
           let cls = "map-dot";
           if (i === pracIdx) cls += " cur";
-          else if (ms && ms.lastPick !== null && ms.lastPick !== undefined) cls += ms.lastCorrect ? " ok" : " ng";
-          return `<button class="${cls}" onclick="pracIdx=${i};renderPracCard();">${i + 1}</button>`;
-        }).join("")}
-      </div>
-    </div>
-  `;
+          else if (ms && ms.lastPick != null) cls += ms.lastCorrect ? " ok" : " ng";
+          return ("<button class=\"" +
+        (cls) +
+        "\" onclick=\"pracIdx=" +
+        (i) +
+        ";renderPracCard();\">" +
+        (i + 1) +
+        "</button>");
+        }).join("")) +
+        "\n      </div>\n    </div>\n  ");
 }
 
 function pickPrac(idx) {
@@ -650,7 +744,7 @@ function submitMock() {
   mockState.submitted = true;
   if (mockTimer) { clearInterval(mockTimer); mockTimer = null; }
   mockState.pool.forEach(q => {
-    if (mockState.answers[q.id] !== undefined) recordAnswer(q, mockState.answers[q.id]);
+    if (mockState.answers[q.id] != null) recordAnswer(q, mockState.answers[q.id]);
   });
   renderMock();
 }
@@ -659,26 +753,19 @@ function renderMock() {
   if (!mockState) {
     const l1n = QUESTIONS.filter(q => q.subject === "L1").length;
     const l2n = QUESTIONS.filter(q => q.subject === "L2").length;
-    area.innerHTML = `
-      <div class="card">
-        <h2 style="font-size:20px;margin-bottom:8px;">官方規則計時模擬考</h2>
-        <p class="muted" style="font-size:14px;margin-bottom:18px;">完全比照經濟部 iPAS 初級「同時報考」判定規則：<strong>雙科平均 ≥ 70 分，且單科皆不得低於 60 分</strong> 才算獲證。作答期間不顯示答案，交卷後立即產生雙科成績單與逐題詳解。</p>
-        <div class="grid g2">
-          <div class="card" style="background:var(--card2);box-shadow:none;">
-            <h3 style="font-size:16px;margin-bottom:6px;">雙科完整模擬考（推薦）</h3>
-            <p class="muted" style="font-size:13px;margin-bottom:14px;">共 ${l1n + l2n} 題（科目一 ${l1n} ＋ 科目二 ${l2n}）｜限時 ${IS_LITE ? 25 : 90} 分鐘</p>
-            <button class="btn gold" onclick="startMock('FULL')">立即開始雙科模考</button>
-          </div>
-          <div class="card" style="background:var(--card2);box-shadow:none;">
-            <h3 style="font-size:16px;margin-bottom:6px;">單科快速測驗</h3>
-            <p class="muted" style="font-size:13px;margin-bottom:14px;">專項突破弱科｜各 ${l1n} 題・限時 ${IS_LITE ? 12 : 45} 分鐘</p>
-            <div style="display:flex;gap:8px;flex-wrap:wrap;">
-              <button class="btn primary" onclick="startMock('L1')">只考 L11</button>
-              <button class="btn primary" onclick="startMock('L2')">只考 L12</button>
-            </div>
-          </div>
-        </div>
-      </div>`;
+    area.innerHTML = ("\n      <div class=\"card\">\n        <h2 style=\"font-size:20px;margin-bottom:8px;\">官方規則計時模擬考</h2>\n        <p class=\"muted\" style=\"font-size:14px;margin-bottom:18px;\">完全比照經濟部 iPAS 初級「同時報考」判定規則：<strong>雙科平均 ≥ 70 分，且單科皆不得低於 60 分</strong> 才算獲證。作答期間不顯示答案，交卷後立即產生雙科成績單與逐題詳解。</p>\n        <div class=\"grid g2\">\n          <div class=\"card\" style=\"background:var(--card2);box-shadow:none;\">\n            <h3 style=\"font-size:16px;margin-bottom:6px;\">雙科完整模擬考（推薦）</h3>\n            <p class=\"muted\" style=\"font-size:13px;margin-bottom:14px;\">共 " +
+        (l1n + l2n) +
+        " 題（科目一 " +
+        (l1n) +
+        " ＋ 科目二 " +
+        (l2n) +
+        "）｜限時 " +
+        (IS_LITE ? 25 : 90) +
+        " 分鐘</p>\n            <button class=\"btn gold\" onclick=\"startMock('FULL')\">立即開始雙科模考</button>\n          </div>\n          <div class=\"card\" style=\"background:var(--card2);box-shadow:none;\">\n            <h3 style=\"font-size:16px;margin-bottom:6px;\">單科快速測驗</h3>\n            <p class=\"muted\" style=\"font-size:13px;margin-bottom:14px;\">專項突破弱科｜各 " +
+        (l1n) +
+        " 題・限時 " +
+        (IS_LITE ? 12 : 45) +
+        " 分鐘</p>\n            <div style=\"display:flex;gap:8px;flex-wrap:wrap;\">\n              <button class=\"btn primary\" onclick=\"startMock('L1')\">只考 L11</button>\n              <button class=\"btn primary\" onclick=\"startMock('L2')\">只考 L12</button>\n            </div>\n          </div>\n        </div>\n      </div>");
     return;
   }
   if (mockState.submitted) {
@@ -693,75 +780,125 @@ function renderMock() {
     if (mockState.mode === "FULL" && r1 && r2) {
       const avg = (r1.score + r2.score) / 2;
       passed = avg >= 70 && r1.score >= 60 && r2.score >= 60;
-      if (passed) msg = `雙科平均 ${avg.toFixed(1)} 分且單科皆達 60 分低標 — 模擬獲證通過！`;
-      else if (avg >= 70) msg = `警告：雙科平均雖達 ${avg.toFixed(1)} 分，但有單科低於 60 分低標，依官方規定無法獲證！`;
-      else msg = `雙科平均 ${avg.toFixed(1)} 分（尚未達 70 分獲證線），請優先檢討下方錯題並補強最弱領域。`;
+      if (passed) msg = ("雙科平均 " +
+        (avg.toFixed(1)) +
+        " 分且單科皆達 60 分低標 — 模擬獲證通過！");
+      else if (avg >= 70) msg = ("警告：雙科平均雖達 " +
+        (avg.toFixed(1)) +
+        " 分，但有單科低於 60 分低標，依官方規定無法獲證！");
+      else msg = ("雙科平均 " +
+        (avg.toFixed(1)) +
+        " 分（尚未達 70 分獲證線），請優先檢討下方錯題並補強最弱領域。");
     } else {
       const r = r1 || r2;
       passed = r.score >= 70;
-      msg = passed ? `單科得分 ${r.score} 分，達到單科 70 分及格標準！` : `單科得分 ${r.score} 分，尚未達 70 分及格標準。`;
+      msg = passed ? ("單科得分 " +
+        (r.score) +
+        " 分，達到單科 70 分及格標準！") : ("單科得分 " +
+        (r.score) +
+        " 分，尚未達 70 分及格標準。");
     }
-    area.innerHTML = `
-      <div class="pass-banner ${passed ? 'pass' : 'fail'}">
-        <h2 style="font-size:22px;margin-bottom:6px;">${passed ? '模擬考結果：恭喜通過！' : '模擬考結果：尚未通過'}</h2>
-        <p style="font-size:14px;">${msg}</p>
-        <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:12px;">
-          ${r1 ? `<span class="pill l1">L11：${r1.score} 分 (${r1.ok}/${r1.total})</span>` : ""}
-          ${r2 ? `<span class="pill l2">L12：${r2.score} 分 (${r2.ok}/${r2.total})</span>` : ""}
-          <span class="pill">用時：${fmtTime(mockState.totalSec - mockState.leftSec)}</span>
-        </div>
-        <div style="margin-top:14px;"><button class="btn primary" onclick="mockState=null;renderMock();">返回重新選擇模考</button></div>
-      </div>
-      <div class="grid" style="gap:12px;">
-        ${mockState.pool.map((q, i) => {
+    area.innerHTML = ("\n      <div class=\"pass-banner " +
+        (passed ? 'pass' : 'fail') +
+        "\">\n        <h2 style=\"font-size:22px;margin-bottom:6px;\">" +
+        (passed ? '模擬考結果：恭喜通過！' : '模擬考結果：尚未通過') +
+        "</h2>\n        <p style=\"font-size:14px;\">" +
+        (msg) +
+        "</p>\n        <div style=\"display:flex;gap:14px;flex-wrap:wrap;margin-top:12px;\">\n          " +
+        (r1 ? ("<span class=\"pill l1\">L11：" +
+        (r1.score) +
+        " 分 (" +
+        (r1.ok) +
+        "/" +
+        (r1.total) +
+        ")</span>") : "") +
+        "\n          " +
+        (r2 ? ("<span class=\"pill l2\">L12：" +
+        (r2.score) +
+        " 分 (" +
+        (r2.ok) +
+        "/" +
+        (r2.total) +
+        ")</span>") : "") +
+        "\n          <span class=\"pill\">用時：" +
+        (fmtTime(mockState.totalSec - mockState.leftSec)) +
+        "</span>\n        </div>\n        <div style=\"margin-top:14px;\"><button class=\"btn primary\" onclick=\"mockState=null;renderMock();\">返回重新選擇模考</button></div>\n      </div>\n      <div class=\"grid\" style=\"gap:12px;\">\n        " +
+        (mockState.pool.map((q, i) => {
           const pick = mockState.answers[q.id];
           const ok = pick === q.ans;
           if (ok) return "";
-          return `<div class="card" style="padding:16px;">
-            <div class="q-meta"><span class="pill hard">錯題 #${i+1}</span><span class="pill">${q.id}</span><span class="pill">${escapeHtml(q.domain)}</span></div>
-            <div style="font-weight:700;margin-bottom:8px;">${escapeHtml(q.q)}</div>
-            <div style="font-size:13px;" class="bad">你的作答：${pick === undefined ? '未作答' : OPT_LETTERS[pick] + '. ' + escapeHtml(q.options[pick])}</div>
-            <div style="font-size:13px;" class="good">正確答案：${OPT_LETTERS[q.ans]}. ${escapeHtml(q.options[q.ans])}</div>
-            <div class="explain-box" style="margin-top:10px;padding:12px;">${escapeHtml(q.exp)}<div class="memo-line">口訣：${escapeHtml(q.memo)}</div></div>
-          </div>`;
-        }).join("") || `<div class="card good">太神了！本次模擬考 0 錯題全對！</div>`}
-      </div>`;
+          return ("<div class=\"card\" style=\"padding:16px;\">\n            <div class=\"q-meta\"><span class=\"pill hard\">錯題 #" +
+        (i+1) +
+        "</span><span class=\"pill\">" +
+        (q.id) +
+        "</span><span class=\"pill\">" +
+        (escapeHtml(q.domain)) +
+        "</span></div>\n            <div style=\"font-weight:700;margin-bottom:8px;\">" +
+        (escapeHtml(q.q)) +
+        "</div>\n            <div style=\"font-size:13px;\" class=\"bad\">你的作答：" +
+        (pick == null ? '未作答' : OPT_LETTERS[pick] + '. ' + escapeHtml(q.options[pick])) +
+        "</div>\n            <div style=\"font-size:13px;\" class=\"good\">正確答案：" +
+        (OPT_LETTERS[q.ans]) +
+        ". " +
+        (escapeHtml(q.options[q.ans])) +
+        "</div>\n            <div class=\"explain-box\" style=\"margin-top:10px;padding:12px;\">" +
+        (escapeHtml(q.explain)) +
+        "<div class=\"memo-line\">口訣：" +
+        (escapeHtml(q.mnemonic)) +
+        "</div></div>\n          </div>");
+        }).join("") || "<div class=\"card good\">太神了！本次模擬考 0 錯題全對！</div>") +
+        "\n      </div>");
     return;
   }
   const q = mockState.pool[mockState.idx];
   const curPick = mockState.answers[q.id];
   const doneCount = Object.keys(mockState.answers).length;
-  area.innerHTML = `
-    <div class="q-card">
-      <div class="q-meta">
-        <span class="pill ${q.subject === 'L1' ? 'l1' : 'l2'}">${q.subject === 'L1' ? 'L11' : 'L12'}｜${escapeHtml(q.domain)}</span>
-        <span class="pill">第 ${mockState.idx + 1} / ${mockState.pool.length} 題（已答 ${doneCount} 題）</span>
-        <span class="timer" id="mockClock" style="margin-left:auto;">${fmtTime(mockState.leftSec)}</span>
-      </div>
-      <div class="q-text">${escapeHtml(q.q)}</div>
-      <div class="opt-list">
-        ${q.options.map((opt, idx) => `
-          <button class="opt ${curPick === idx ? 'selected' : ''}" onclick="mockState.answers['${q.id}']=${idx};renderMock();">
-            <span class="opt-key">${OPT_LETTERS[idx]}</span>
-            <span>${escapeHtml(opt)}</span>
-          </button>`).join("")}
-      </div>
-      <div class="q-footer">
-        <button class="btn" ${mockState.idx === 0 ? "disabled" : ""} onclick="mockState.idx--;renderMock();">← 上一題</button>
-        <div style="display:flex;gap:8px;">
-          <button class="btn gold" onclick="if(confirm('確定現在交卷？未作答題將以 0 分計算。'))submitMock();">立即交卷看成績</button>
-          <button class="btn primary" ${mockState.idx >= mockState.pool.length - 1 ? "disabled" : ""} onclick="mockState.idx++;renderMock();">下一題 →</button>
-        </div>
-      </div>
-      <div class="q-map">
-        ${mockState.pool.map((mq, i) => {
+  area.innerHTML = ("\n    <div class=\"q-card\">\n      <div class=\"q-meta\">\n        <span class=\"pill " +
+        (q.subject === 'L1' ? 'l1' : 'l2') +
+        "\">" +
+        (q.subject === 'L1' ? 'L11' : 'L12') +
+        "｜" +
+        (escapeHtml(q.domain)) +
+        "</span>\n        <span class=\"pill\">第 " +
+        (mockState.idx + 1) +
+        " / " +
+        (mockState.pool.length) +
+        " 題（已答 " +
+        (doneCount) +
+        " 題）</span>\n        <span class=\"timer\" id=\"mockClock\" style=\"margin-left:auto;\">" +
+        (fmtTime(mockState.leftSec)) +
+        "</span>\n      </div>\n      <div class=\"q-text\">" +
+        (escapeHtml(q.q)) +
+        "</div>\n      <div class=\"opt-list\">\n        " +
+        (q.options.map((opt, idx) => ("\n          <button class=\"opt " +
+        (curPick === idx ? 'selected' : '') +
+        "\" onclick=\"mockState.answers['" +
+        (q.id) +
+        "']=" +
+        (idx) +
+        ";renderMock();\">\n            <span class=\"opt-key\">" +
+        (OPT_LETTERS[idx]) +
+        "</span>\n            <span>" +
+        (escapeHtml(opt)) +
+        "</span>\n          </button>")).join("")) +
+        "\n      </div>\n      <div class=\"q-footer\">\n        <button class=\"btn\" " +
+        (mockState.idx === 0 ? "disabled" : "") +
+        " onclick=\"mockState.idx--;renderMock();\">← 上一題</button>\n        <div style=\"display:flex;gap:8px;\">\n          <button class=\"btn gold\" onclick=\"if(confirm('確定現在交卷？未作答題將以 0 分計算。'))submitMock();\">立即交卷看成績</button>\n          <button class=\"btn primary\" " +
+        (mockState.idx >= mockState.pool.length - 1 ? "disabled" : "") +
+        " onclick=\"mockState.idx++;renderMock();\">下一題 →</button>\n        </div>\n      </div>\n      <div class=\"q-map\">\n        " +
+        (mockState.pool.map((mq, i) => {
           let cls = "map-dot";
           if (i === mockState.idx) cls += " cur";
-          else if (mockState.answers[mq.id] !== undefined) cls += " ans";
-          return `<button class="${cls}" onclick="mockState.idx=${i};renderMock();">${i + 1}</button>`;
-        }).join("")}
-      </div>
-    </div>`;
+          else if (mockState.answers[mq.id] != null) cls += " ans";
+          return ("<button class=\"" +
+        (cls) +
+        "\" onclick=\"mockState.idx=" +
+        (i) +
+        ";renderMock();\">" +
+        (i + 1) +
+        "</button>");
+        }).join("")) +
+        "\n      </div>\n    </div>");
 }
 
 // Wrong book & bookmarks
@@ -783,44 +920,67 @@ function renderWrongBook() {
   }
   const area = document.getElementById("wbArea");
   if (!list.length) {
-    area.innerHTML = `<div class="card empty">這裡目前是空的！去刷題練習挑戰一下吧。</div>`;
+    area.innerHTML = "<div class=\"card empty\">這裡目前是空的！去刷題練習挑戰一下吧。</div>";
     return;
   }
-  area.innerHTML = `<div class="grid" style="gap:12px;">` + list.map(q => {
+  area.innerHTML = "<div class=\"grid\" style=\"gap:12px;\">" + list.map(q => {
     const s = state.stats[q.id] || { right:0, wrong:0, streak:0 };
-    return `<div class="card">
-      <div class="q-meta">
-        <span class="pill ${q.subject === 'L1' ? 'l1' : 'l2'}">${q.subject === 'L1' ? 'L11' : 'L12'}</span>
-        <span class="pill">${escapeHtml(q.domain)}</span>
-        <span class="pill">${q.id}</span>
-        ${wbMode === "wrong" ? `<span class="pill hard">錯 ${s.wrong} 次・連對 ${s.streak}/2 消錯</span>` : ""}
-        <button class="btn sm" style="margin-left:auto;" onclick="toggleBookmark('${q.id}')">${state.bookmarks[q.id] ? '取消收藏' : '收藏'}</button>
-      </div>
-      <div style="font-weight:700;margin-bottom:8px;">${escapeHtml(q.q)}</div>
-      <div class="good" style="font-size:13.5px;margin-bottom:6px;">正解：${OPT_LETTERS[q.ans]}. ${escapeHtml(q.options[q.ans])}</div>
-      <div class="muted" style="font-size:13px;">${escapeHtml(q.exp)}</div>
-      <div class="memo-line" style="font-size:13px;">口訣：${escapeHtml(q.memo)}</div>
-      ${state.notes[q.id] ? `<div style="margin-top:8px;padding:8px 12px;border-radius:8px;background:var(--bg2);font-size:12.5px;"><strong>我的筆記：</strong>${escapeHtml(state.notes[q.id])}</div>` : ""}
-    </div>`;
-  }).join("") + `</div>`;
+    return ("<div class=\"card\">\n      <div class=\"q-meta\">\n        <span class=\"pill " +
+        (q.subject === 'L1' ? 'l1' : 'l2') +
+        "\">" +
+        (q.subject === 'L1' ? 'L11' : 'L12') +
+        "</span>\n        <span class=\"pill\">" +
+        (escapeHtml(q.domain)) +
+        "</span>\n        <span class=\"pill\">" +
+        (q.id) +
+        "</span>\n        " +
+        (wbMode === "wrong" ? ("<span class=\"pill hard\">錯 " +
+        (s.wrong) +
+        " 次・連對 " +
+        (s.streak) +
+        "/2 消錯</span>") : "") +
+        "\n        <button class=\"btn sm\" style=\"margin-left:auto;\" onclick=\"toggleBookmark('" +
+        (q.id) +
+        "')\">" +
+        (state.bookmarks[q.id] ? '取消收藏' : '收藏') +
+        "</button>\n      </div>\n      <div style=\"font-weight:700;margin-bottom:8px;\">" +
+        (escapeHtml(q.q)) +
+        "</div>\n      <div class=\"good\" style=\"font-size:13.5px;margin-bottom:6px;\">正解：" +
+        (OPT_LETTERS[q.ans]) +
+        ". " +
+        (escapeHtml(q.options[q.ans])) +
+        "</div>\n      <div class=\"muted\" style=\"font-size:13px;\">" +
+        (escapeHtml(q.explain)) +
+        "</div>\n      <div class=\"memo-line\" style=\"font-size:13px;\">口訣：" +
+        (escapeHtml(q.mnemonic)) +
+        "</div>\n      " +
+        (state.notes[q.id] ? ("<div style=\"margin-top:8px;padding:8px 12px;border-radius:8px;background:var(--bg2);font-size:12.5px;\"><strong>我的筆記：</strong>" +
+        (escapeHtml(state.notes[q.id])) +
+        "</div>") : "") +
+        "\n    </div>");
+  }).join("") + "</div>";
 }
 
 // Cheat sheet
 function renderCheat(filterSub) {
   const rows = CHEAT_SHEETS.filter(c => filterSub === "ALL" || c.subject === filterSub);
-  document.getElementById("cheatArea").innerHTML = rows.map(c => `
-    <div class="card">
-      <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px;">
-        <span class="pill ${c.subject === 'L1' ? 'l1' : 'l2'}">${c.subject === 'L1' ? 'L11' : 'L12'}</span>
-        <h3 style="font-size:16px;">${escapeHtml(c.title)}</h3>
-      </div>
-      <div class="table-wrap">
-        <table>
-          <thead><tr>${c.headers.map(h => `<th>${escapeHtml(h)}</th>`).join("")}</tr></thead>
-          <tbody>${c.rows.map(r => `<tr>${r.map(cell => `<td>${escapeHtml(cell)}</td>`).join("")}</tr>`).join("")}</tbody>
-        </table>
-      </div>
-    </div>`).join("");
+  document.getElementById("cheatArea").innerHTML = rows.map(c => ("\n    <div class=\"card\">\n      <div style=\"display:flex;align-items:center;gap:8px;margin-bottom:8px;\">\n        <span class=\"pill " +
+        (c.subject === 'L1' ? 'l1' : 'l2') +
+        "\">" +
+        (c.subject === 'L1' ? 'L11' : 'L12') +
+        "</span>\n        <h3 style=\"font-size:16px;\">" +
+        (escapeHtml(c.title)) +
+        "</h3>\n      </div>\n      <div class=\"table-wrap\">\n        <table>\n          <thead><tr>" +
+        (c.headers.map(h => ("<th>" +
+        (escapeHtml(h)) +
+        "</th>")).join("")) +
+        "</tr></thead>\n          <tbody>" +
+        (c.rows.map(r => ("<tr>" +
+        (r.map(cell => ("<td>" +
+        (escapeHtml(cell)) +
+        "</td>")).join("")) +
+        "</tr>")).join("")) +
+        "</tbody>\n        </table>\n      </div>\n    </div>")).join("");
 }
 
 // Export / Import / Reset
@@ -828,7 +988,7 @@ document.getElementById("exportBtn").onclick = () => {
   const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
   const a = document.createElement("a");
   a.href = URL.createObjectURL(blob);
-  a.download = "ipas_ai_planner_progress.json";
+  a.download = "ipas_netzero_progress.json";
   a.click();
   URL.revokeObjectURL(a.href);
 };
@@ -839,7 +999,7 @@ document.getElementById("importInput").onchange = e => {
     try {
       const parsed = JSON.parse(rd.result);
       if (parsed && typeof parsed === "object" && parsed.stats) {
-        state = { ...defaultState(), ...parsed };
+        state = normalizeState(parsed);
         applyTheme(); saveState(); renderDashboard(); alert("進度已成功匯入！");
       } else alert("檔案格式不正確");
     } catch { alert("無法解析 JSON 檔案"); }
